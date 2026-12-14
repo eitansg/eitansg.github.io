@@ -6,7 +6,7 @@ category: working
 permalink: /research/2026_trump
 excerpt: 'Trump-appointed appellate judges do not produce more conservative case outcomes than other Republican appointees, but they do cast more conservative votes from the bench.'
 date: 2026-07-20
-venue: 'Submitted, 2026.'
+venue: 'Under revision, 2026.'
 paperurl: 'https://eitansg.github.io/files/papers/trump.pdf'
 ---
 
