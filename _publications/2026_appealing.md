@@ -1,17 +1,17 @@
 ---
-title: "Appealing to Large-Language-Model-as-Judge: Annotating and Analyzing the Universe of U.S. Appellate Opinions"
+title: "Language Models Following Expert Codebooks Annotate Complex Legal Text at Least as Well as Human Coders"
 coauthors: '[Jonathan Kastellec](https://jkastellec.scholar.princeton.edu/)'
 collection: research
 category: working
 permalink: /research/2026_appealing
-excerpt: 'We show how to convert expert-written codebooks into machine-extractable facts, building a universe-level annotated database of published U.S. Courts of Appeals opinions (440,000 published opinions, 1892--2025) with human-level accuracy at 1/500th the cost of hand coding. *A new version with updated codings and additional validation is coming soon.*'
-date: 2026-09-01
+excerpt: 'We show that a language model following the codebooks written for human coders can label every published U.S. federal appeals court opinion (over 450,000 decisions spanning more than a century) at least as accurately as human coders.'
+date: 2026-12-02
 venue: 'Submitted, 2026.'
 paperurl: 'https://eitansg.github.io/files/papers/llm_appeals.pdf'
 ---
 
-*Note: A new version with updated codings and additional validation is coming soon.*
+*This paper supersedes our earlier working paper, "Appealing to Large-Language-Model-as-Judge: Annotating and Analyzing the Universe of U.S. Appellate Opinions." Its September 2026 version is [here](https://eitansg.github.io/files/papers/llm_appeals_09-2026.pdf).*
 
-Abstract: We automate annotation of social science texts by manually converting expert codebooks into discrete facts, then automatically extracting those facts using a reproducible, multi-step large language model pipeline. Applying this approach to the U.S. Courts of Appeals, we build a universe-level database of all 440,000 published opinions---twenty times larger than existing hand-coded samples---over 500 times cheaper and 5,000 times faster than hand coding. Our annotations agree with human coders 85--95% of the time on metadata, substantive issues, and litigant types; and 80% on ideological direction (liberal or conservative). Against independent administrative records, they outperform human coders on nearly every available variable, suggesting residual disagreement reflects judgment rather than machine error. Performance depends on our domain-informed task design, not model choice, examples, or fine-tuning. Using our data, we show that partisan polarization is driven largely by dissenting votes and predicts outcomes better than litigant identity.
+Abstract: Social science has long relied on human coders to annotate text data. Large language models (LLMs) now handle many simple annotation tasks, but matching human performance on complex documents like court opinions remains challenging. We develop, validate, and release a replicable approach in which an open-weight (freely downloadable) LLM follows the same codebooks written for human coders. Applied to every published U.S. federal appeals court opinion---over 450,000 decisions spanning more than a century---our approach covers twenty times more decisions than existing human-coded databases in 90 hours for about $2,200. Our labels match the Songer database, the field's human-coded standard, 84--93% of the time on major variables like whether an appeal is affirmed and whether the decision is liberal or conservative. Two other leading LLMs, refereeing the disagreements blind, attribute over half to errors in the human coding but under a quarter to our errors. The federal courts' own administrative records, which cover outcomes, issues, and litigants (but not ideological direction), corroborate this finding: our labels match those records about as often as the human coders' do. Performance depends on giving the model the codebook's rules and letting it reason, not on worked examples or prompt structure, likely making the approach portable to other fields with expert-written codebooks. As an application, we show that partisan voting on three-judge panels has grown since the 1980s, while judges outvoted by the other party's appointees increasingly dissent, a trend the human-coded sample is too thin to measure.
 
 Download the latest version [here](https://eitansg.github.io/files/papers/llm_appeals.pdf).
